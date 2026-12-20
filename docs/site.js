@@ -10,63 +10,47 @@
     'nav.privacy': 'Privacy',
     'nav.download': 'Download',
     'langLabel': 'Language',
-    'hero.title': 'All your PC games under one arcade.',
-    'hero.lead': 'Arcada brings the games from Steam, Epic Games, GOG, Xbox, Ubisoft Connect, EA app, Battle.net, Riot, your emulators and the ones with no store into one library. It launches them, counts the time you play and lets you organise everything your way.',
+    'hero.title': 'The ultimate suite for PC gaming',
+    'hero.lead': 'Arcada brings the games from all your platforms, launchers and emulators into one library. Completely free and with no ads.',
     'cta.download': 'Download for Windows',
     'cta.meta': 'Windows 10 and 11, 64-bit',
-    'hero.arcade': 'Some of Arcada’s themes',
-    'alt.original': 'The Original theme: the sidebar and the featured game',
-    'alt.selecao': 'The Seleção theme, like an arcade cabinet',
-    'alt.vitrine': 'The Vitrine theme, with covers on display',
-    'alt.mosaico': 'The Mosaico theme, a light board of tiles',
-    'alt.foco': 'The Foco theme, one game at a time',
-    'alt.cinema': 'The Cinema theme, full screen',
-    'alt.prateleiras': 'The Prateleiras theme, with a rotating spotlight',
-    'stores.title': 'One library for every store',
-    'stores.p1': 'It finds the games installed on this PC without asking you to sign in. Connect your accounts and the games you own but haven’t installed show up too. A game you have in several stores appears only once.',
-    'stores.list': 'Steam, Epic Games, GOG, Xbox and PC Game Pass, Ubisoft Connect, EA app, Battle.net, Riot, Rockstar, emulators and the folders where you keep games without a store.',
-    'stores.p2': 'It installs games without opening the stores, as far as each one allows, and shows downloads with their progress, speed and time left.',
+    'stores.title': 'One library, every game',
+    'stores.p1': 'Connect your accounts and Arcada takes care of the rest.',
+    'stores.list': 'Steam, Epic Games, GOG, Xbox and PC Game Pass, Ubisoft Connect, EA app, Battle.net, Riot, Rockstar, Emulators.',
+    'stores.p2': 'Install games straight from Arcada and leave the launchers aside.',
     'alt.library': 'Arcada’s Library, with the game covers in a grid',
     'game.title': 'A page for every game',
-    'game.p': 'Description, genres and dates, Steam and Xbox achievements (rare ones highlighted, secret ones hidden until you unlock them), HowLongToBeat times, DLCs, critic scores, guides and news. The art arrives on its own, and games without art get a cover made by Arcada.',
+    'game.p': 'Description, achievements, HowLongToBeat integration, DLCs, reviews, guides and news. Integration with IGDB, SteamGridDB and the LaunchBox Games Database.',
     'alt.game': 'A game page, with hours played, achievements and the description',
-    'themes.title': 'Nine themes, eleven styles',
-    'themes.p': 'The theme changes where the navigation sits and what the Home page looks like. The style changes the colours, the typefaces and the animations. Any theme works with any style, in dark, OLED, light or following Windows.',
+    'themes.title': 'Make it your own',
+    'themes.p': 'Arcada comes with 9 different themes and 11 styles that you can mix freely, giving you 99 different ways to enjoy the app the way you like.',
     'themes.tabs': 'Themes',
     'trio.title': 'News, releases and prices',
     'trio.news.t': 'News',
-    'trio.news.p': 'Gaming sites from your country and from around the world, read inside Arcada with just the article.',
+    'trio.news.p': 'The latest news, updates and reviews from the world of video games, technology and entertainment.',
     'trio.releases.t': 'Releases',
-    'trio.releases.p': 'A calendar of what’s coming out, with your wishlist highlighted and free games on the days they’re available.',
+    'trio.releases.p': 'A calendar of upcoming releases, with your wishlist and limited-time free games highlighted.',
     'trio.shop.t': 'Store',
-    'trio.shop.p': 'Search for a game and compare prices across stores. Buying opens the store’s own page.',
+    'trio.shop.p': 'Search and compare game prices.',
     'alt.news': 'The News page',
     'alt.releases': 'The Releases calendar',
     'alt.shop': 'The Store, with prices from several stores side by side',
-    'tv.title': 'TV mode, for the sofa',
-    'tv.p': 'Full screen and a controller: Xbox, PlayStation and others that Windows recognises. There are nine modes, one for each theme, and all of them work with any style.',
+    'tv.title': 'TV mode',
+    'tv.p': 'Put the keyboard and mouse away, pick up the controller and relax. Full screen, with navigation built for a controller and the sofa.',
     'alt.tv': 'TV mode, with controller buttons along the bottom',
-    'more.title': 'More things Arcada does',
+    'more.title': 'More Arcada features',
     'more.time.t': 'Counts your time',
-    'more.time.p': 'Every session, even in games without a store, and the statistics: hours per week, play days over the last year, most played.',
+    'more.time.p': 'In every session and every game, your play time is counted and added to the statistics.',
     'more.order.t': 'Organise it your way',
-    'more.order.p': 'Favourites, collections, status (to play, playing, finished), rating, notes and hidden games, with filters and search.',
-    'more.quick.t': 'Quick launch',
-    'more.quick.p': 'Ctrl+K, type part of the name and press Enter.',
-    'more.free.t': 'Free games',
-    'more.free.p': 'The Free tab shows the free-to-play games and demos from Steam and GOG that you don’t have yet.',
-    'more.win.t': 'At home in Windows',
-    'more.win.p': 'Desktop shortcuts, recent games in the taskbar, an icon in the notification area and starting with Windows.',
+    'more.order.p': 'Favourites, collections, game progress, notes and hidden games, with filters and search.',
+    'more.free.t': 'Free-to-play games and demos',
+    'more.free.p': 'Find demos and free-to-play games you don’t have in your library yet and add them straight from Arcada.',
     'more.lang.t': 'Seven languages',
-    'more.lang.p': 'European Portuguese, English, Spanish, French, German, Simplified Chinese and Japanese.',
-    'more.update.t': 'Updates itself',
-    'more.update.p': 'It looks for new versions when you open Arcada and installs them when you quit, never with a game running.',
-    'more.report.t': 'Report problems',
-    'more.report.p': 'In Settings, write what happened, add captures (of an Arcada page, another window or the whole screen) and send.',
-    'privacy.title': 'Your data stays on your PC',
-    'privacy.p1': 'Your library, sessions, settings and images live in <code>%APPDATA%\\Arcada</code>. There’s no Arcada account and no ads.',
-    'privacy.p2': 'Arcada doesn’t store passwords: to connect an account, you sign in on the store’s own page.',
-    'privacy.p3': 'A problem report only leaves when you press Send, and before that you can see the log that goes with it, already without keys, e-mails or the name of your Windows folder.',
+    'more.lang.p': 'Portuguese, English, Spanish, French, German, Simplified Chinese and Japanese.',
+    'privacy.title': 'Safe and private',
+    'privacy.p1': 'Arcada doesn’t collect information about you: there’s no Arcada account, no ads and no usage statistics.',
+    'privacy.p2': 'Your library, sessions, settings and images are stored locally on your computer.',
+    'privacy.p3': 'Backups let you take Arcada’s data to another computer: they’re your own files, and nothing is shared online.',
     'alt.stats': 'Statistics, with hours per week and play days over the last year',
     'dl.title': 'Download Arcada',
     'dl.alpha': 'Arcada is still an alpha: it’s being tested and changes quickly.',
@@ -74,11 +58,11 @@
     'dl.updates': 'Once installed, it updates itself.',
     'dl.all': 'All versions on GitHub',
     'foot.trademarks': 'Arcada isn’t affiliated with any of the stores. Steam, Epic Games, GOG, Xbox, Ubisoft Connect, EA app, Battle.net, Riot and Rockstar are trademarks of their respective owners.',
-    'foot.shots': 'The images come from Arcada’s preview, with made-up games.',
-    'foot.fonts': 'Typefaces: Big Shoulders Display and Onest (SIL Open Font License).',
+    'foot.art': 'Game covers and images belong to their respective owners.',
   };
+
   // as chaves cujo texto leva HTML (do próprio site, nunca de fora)
-  const HTML_KEYS = new Set(['privacy.p1']);
+  const HTML_KEYS = new Set([]);
 
   const THEMES = {
     original: { name: 'Original', pt: 'A barra ao lado e a página Início com o jogo em destaque, os jogados há pouco e os favoritos.', en: 'The sidebar and a Home page with the featured game, recently played and favourites.' },
@@ -130,7 +114,7 @@
       const v = lang === 'en' ? EN[k] : PT[`aria:${k}`];
       if (v != null) el.setAttribute('aria-label', v);
     }
-    document.title = lang === 'en' ? 'Arcada — all your PC games under one arcade' : PT.__title;
+    document.title = lang === 'en' ? 'Arcada — the ultimate suite for PC gaming' : PT.__title;
     for (const b of document.querySelectorAll('[data-lang]')) b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
     showTheme(theme, false);
     showRelease();
@@ -152,7 +136,7 @@
     if (cap) cap.textContent = t[lang];
     if (!img) return;
     const alt = lang === 'en' ? `The Home page of the ${t.name} theme` : `A página Início do tema ${t.name}`;
-    const src = `img/home-${id}.webp`;
+    const src = `img/home-${id}.jpg`;
     if (img.getAttribute('src') === src) { img.alt = alt; return; }
     if (animate && stage) stage.classList.add('swap');
     const next = new Image();
@@ -240,9 +224,29 @@
     } catch { /* fica a ligação para a página das versões */ }
   }
 
+  // ------------------------------------------------------------------ as capturas largas
+  // (20/12) as capturas são da janela maximizada: num ecrã largo ficam largas, e aí a imagem fica com a largura toda
+  // (o texto passa para cima dela). A forma vem das medidas do <img> (o publicar-site põe lá as da imagem) ou, sem
+  // elas, da própria imagem quando acaba de carregar.
+  const WIDE = 2.05;
+  function markWide(img) {
+    const fig = img.closest('figure');
+    if (!fig) return;
+    const w = img.naturalWidth || Number(img.getAttribute('width')) || 0;
+    const h = img.naturalHeight || Number(img.getAttribute('height')) || 0;
+    fig.classList.toggle('wide', !!(w && h && w / h >= WIDE));
+  }
+  function watchShots() {
+    for (const img of document.querySelectorAll('figure img')) {
+      markWide(img);
+      img.addEventListener('load', () => markWide(img));
+    }
+  }
+
   // ------------------------------------------------------------------ arranque
   function start() {
     remember();
+    watchShots();
     for (const b of document.querySelectorAll('[data-lang]')) b.addEventListener('click', () => { store.set('arcada-site-lang', b.dataset.lang); setLang(b.dataset.lang); });
     wireThemes();
     const saved = store.get('arcada-site-lang');
