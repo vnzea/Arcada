@@ -66,9 +66,14 @@ code { font: 500 0.92em/1 var(--text); color: var(--cal); background: rgba(238, 
 .links a { color: var(--mist); text-decoration: none; font-size: 0.95rem; }
 .links a:hover { color: var(--cal); }
 .top-end { margin-left: auto; display: flex; align-items: center; gap: 14px; }
-.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 2px; }
-.lang button { background: none; border: 0; color: var(--mist); font: 600 0.8rem/1 var(--text); padding: 7px 10px; border-radius: 999px; cursor: pointer; }
-.lang button[aria-pressed="true"] { background: rgba(238, 244, 242, 0.12); color: var(--cal); }
+/* a língua (20/12, à noite): as sete do Arcada numa lista, com o globo à esquerda e a seta à direita */
+.lang { position: relative; display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 999px; color: var(--mist); transition: border-color 160ms ease, color 160ms ease; }
+.lang:hover, .lang:focus-within { border-color: rgba(238, 244, 242, 0.32); color: var(--cal); }
+.lang .globe { position: absolute; left: 11px; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; pointer-events: none; }
+.lang::after { content: ""; position: absolute; right: 13px; top: 50%; width: 6px; height: 6px; margin-top: -5px; border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor; transform: rotate(45deg); pointer-events: none; }
+.lang select { appearance: none; -webkit-appearance: none; background: transparent; border: 0; border-radius: 999px; color: var(--cal); font: 600 0.85rem/1 var(--text); padding: 9px 32px 9px 34px; cursor: pointer; }
+.lang select:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
+.lang option { background: var(--deep); color: var(--cal); }
 
 /* o princípio: o título, em maiúsculas e grande, e o botão de descarregar */
 .hero {

@@ -1,15 +1,16 @@
 <!doctype html>
-<html lang="pt-PT" data-repo="vnzea/Arcada">
+<html lang="en" data-repo="vnzea/Arcada">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arcada — a suite definitiva para PC gaming</title>
-<meta name="description" content="O Arcada junta numa biblioteca os jogos de todas as tuas plataformas, launchers e emuladores. Completamente grátis e sem anúncios. Para Windows 10 e 11.">
+<title>Arcada — the ultimate suite for PC gaming</title>
+<meta name="description" content="Arcada brings the games from all your platforms, launchers and emulators into one library. Completely free and with no ads. For Windows 10 and 11.">
 <meta name="theme-color" content="#0A1A1F">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://vnzea.github.io/Arcada/">
 <meta property="og:title" content="Arcada">
-<meta property="og:description" content="A suite definitiva para PC gaming: os jogos de todas as tuas plataformas, launchers e emuladores numa biblioteca. Completamente grátis e sem anúncios.">
-<meta property="og:image" content="img/og.jpg">
+<meta property="og:description" content="The ultimate suite for PC gaming: the games from all your platforms, launchers and emulators in one library. Completely free and with no ads.">
+<meta property="og:image" content="https://vnzea.github.io/Arcada/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icon-180.png">
@@ -19,7 +20,7 @@
 <script src="site.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#conteudo" data-i18n="skip">Saltar para o conteúdo</a>
+<a class="skip" href="#conteudo" data-i18n="skip">Skip to content</a>
 
 <header class="top">
   <div class="wrap top-in">
@@ -27,17 +28,25 @@
       <svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20.5V11a6 6 0 0 1 12 0v9.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M10.4 12.6v5.2l4.4-2.6z" fill="currentColor"/></svg>
       <span>Arcada</span>
     </a>
-    <nav class="links" aria-label="Secções" data-i18n-aria-label="navLabel">
-      <a href="#lojas" data-i18n="nav.features">Funcionalidades</a>
-      <a href="#temas" data-i18n="nav.themes">Temas</a>
-      <a href="#privacidade" data-i18n="nav.privacy">Privacidade</a>
+    <nav class="links" aria-label="Sections" data-i18n-aria-label="navLabel">
+      <a href="#lojas" data-i18n="nav.features">Features</a>
+      <a href="#temas" data-i18n="nav.themes">Themes</a>
+      <a href="#privacidade" data-i18n="nav.privacy">Privacy</a>
     </nav>
     <div class="top-end">
-      <div class="lang" role="group" aria-label="Língua" data-i18n-aria-label="langLabel">
-        <button type="button" data-lang="pt" aria-pressed="true">PT</button>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      </div>
-      <a class="btn btn-small" href="#descarregar" data-i18n="nav.download">Descarregar</a>
+      <label class="lang">
+        <svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5s1.2-6.1 3.5-8.5z"/></svg>
+        <select data-lang-select aria-label="Language" data-i18n-aria-label="langLabel">
+          <option value="en" lang="en" selected>English</option>
+          <option value="pt" lang="pt-PT">Português</option>
+          <option value="es" lang="es">Español</option>
+          <option value="fr" lang="fr">Français</option>
+          <option value="de" lang="de">Deutsch</option>
+          <option value="zh" lang="zh-Hans">简体中文</option>
+          <option value="ja" lang="ja">日本語</option>
+        </select>
+      </label>
+      <a class="btn btn-small" href="#descarregar" data-i18n="nav.download">Download</a>
     </div>
   </div>
 </header>
@@ -45,11 +54,11 @@
 <main id="conteudo">
   <section class="hero">
     <div class="wrap hero-in">
-      <h1 data-i18n="hero.title">A suite definitiva para PC gaming</h1>
-      <p class="lead" data-i18n="hero.lead">O Arcada junta numa biblioteca os jogos de todas as tuas plataformas, launchers e emuladores. Completamente grátis e sem anúncios.</p>
+      <h1 data-i18n="hero.title">The ultimate suite for PC gaming</h1>
+      <p class="lead" data-i18n="hero.lead">Arcada brings the games from all your platforms, launchers and emulators into one library. Completely free and with no ads.</p>
       <div class="cta">
-        <a class="btn" href="#descarregar" data-download data-i18n="cta.download">Descarregar para Windows</a>
-        <p class="meta" data-version data-i18n="cta.meta">Windows 10 e 11, 64 bits</p>
+        <a class="btn" href="#descarregar" data-download data-i18n="cta.download">Download for Windows</a>
+        <p class="meta" data-version data-i18n="cta.meta">Windows 10 and 11, 64-bit</p>
       </div>
       <svg class="hero-door" viewBox="0 0 120 150" aria-hidden="true"><path d="M14 146V62a46 46 0 0 1 92 0v84" fill="none" stroke="url(#hg)" stroke-width="7" stroke-linecap="round"/><path d="M50 74v44l36-22z" fill="#FF7A5C"/><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A7E"/><stop offset="1" stop-color="#FF6A48" stop-opacity="0.15"/></linearGradient></defs></svg>
     </div>
@@ -58,13 +67,13 @@
   <section class="band" id="lojas">
     <div class="wrap split">
       <div class="split-text">
-        <h2 data-i18n="stores.title">Uma biblioteca, todos os jogos</h2>
-        <p data-i18n="stores.p1">Liga as tuas contas e o Arcada trata do resto.</p>
-        <p class="stores" data-i18n="stores.list">Steam, Epic Games, GOG, Xbox e PC Game Pass, Ubisoft Connect, EA app, Battle.net, Riot, Rockstar, Emuladores.</p>
-        <p data-i18n="stores.p2">Instala os jogos diretamente pelo Arcada e deixa os launchers de lado.</p>
+        <h2 data-i18n="stores.title">One library, every game</h2>
+        <p data-i18n="stores.p1">Connect your accounts and Arcada takes care of the rest.</p>
+        <p class="stores" data-i18n="stores.list">Steam, Epic Games, GOG, Xbox and PC Game Pass, Ubisoft Connect, EA app, Battle.net, Riot, Rockstar, Emulators.</p>
+        <p data-i18n="stores.p2">Install games straight from Arcada and leave the launchers aside.</p>
       </div>
       <figure class="shot shot-bleed">
-        <img src="img/library.jpg" width="1920" height="774" loading="lazy" alt="A Biblioteca do Arcada, com as capas dos jogos em grelha" data-i18n-alt="alt.library">
+        <img src="img/library.jpg" width="1920" height="774" loading="lazy" alt="Arcada’s Library, with the game covers in a grid" data-i18n-alt="alt.library">
       </figure>
     </div>
   </section>
@@ -72,11 +81,11 @@
   <section class="band">
     <div class="wrap">
       <div class="narrow">
-        <h2 data-i18n="game.title">Cada jogo com a sua página</h2>
-        <p data-i18n="game.p">Descrição, conquistas, integração do HowLongToBeat, DLCs, críticas, guias e notícias. Integração do IGDB, SteamGridDB e LaunchBox Games Database.</p>
+        <h2 data-i18n="game.title">A page for every game</h2>
+        <p data-i18n="game.p">Description, achievements, HowLongToBeat integration, DLCs, reviews, guides and news. Integration with IGDB, SteamGridDB and the LaunchBox Games Database.</p>
       </div>
       <figure class="shot shot-wide">
-        <img src="img/library-game.jpg" width="1920" height="774" loading="lazy" alt="A página de um jogo, com as horas jogadas, as conquistas e a descrição" data-i18n-alt="alt.game">
+        <img src="img/library-game.jpg" width="1920" height="774" loading="lazy" alt="A game page, with hours played, achievements and the description" data-i18n-alt="alt.game">
       </figure>
     </div>
   </section>
@@ -84,24 +93,24 @@
   <section class="band band-deep" id="temas">
     <div class="wrap">
       <div class="narrow">
-        <h2 data-i18n="themes.title">Personaliza à tua medida</h2>
-        <p data-i18n="themes.p">O Arcada conta com 9 temas diferentes e 11 estilos que são intercambiáveis entre si, disponibilizando 99 maneiras diferentes de usufruíres da aplicação ao teu gosto.</p>
+        <h2 data-i18n="themes.title">Make it your own</h2>
+        <p data-i18n="themes.p">Arcada comes with 9 different themes and 11 styles that you can mix freely, giving you 99 different ways to enjoy the app the way you like.</p>
       </div>
       <div class="picker">
-        <div class="tabs" role="tablist" aria-label="Temas" data-i18n-aria-label="themes.tabs">
+        <div class="tabs" role="tablist" aria-label="Themes" data-i18n-aria-label="themes.tabs">
           <button type="button" role="tab" aria-selected="true" aria-controls="tema-vista" data-theme="original">Original</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="selecao" tabindex="-1">Seleção</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="consola" tabindex="-1">Consola</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="selecao" tabindex="-1">Selection</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="consola" tabindex="-1">Console</button>
           <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="cinema" tabindex="-1">Cinema</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="classica" tabindex="-1">Clássica</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="prateleiras" tabindex="-1">Prateleiras</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="mosaico" tabindex="-1">Mosaico</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="vitrine" tabindex="-1">Vitrine</button>
-          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="foco" tabindex="-1">Foco</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="classica" tabindex="-1">Classic</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="prateleiras" tabindex="-1">Shelves</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="mosaico" tabindex="-1">Mosaic</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="vitrine" tabindex="-1">Showcase</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="tema-vista" data-theme="foco" tabindex="-1">Focus</button>
         </div>
         <figure class="stage" id="tema-vista" role="tabpanel">
-          <img src="img/home-original.jpg" width="1920" height="774" loading="lazy" alt="A página Início do tema Original" data-theme-img>
-          <figcaption data-theme-cap>A barra ao lado e a página Início com o jogo em destaque, os jogados há pouco e os favoritos.</figcaption>
+          <img src="img/home-original.jpg" width="1920" height="774" loading="lazy" alt="The Home page of the Original theme" data-theme-img>
+          <figcaption data-theme-cap>The sidebar and a Home page with the featured game, recently played and favourites.</figcaption>
         </figure>
       </div>
     </div>
@@ -109,19 +118,19 @@
 
   <section class="band">
     <div class="wrap">
-      <h2 class="narrow" data-i18n="trio.title">Notícias, Lançamentos e Loja</h2>
+      <h2 class="narrow" data-i18n="trio.title">News, Releases and Store</h2>
       <div class="trio">
         <figure class="trio-item">
-          <img src="img/news.jpg" width="1920" height="774" loading="lazy" alt="A página Notícias" data-i18n-alt="alt.news">
-          <figcaption><h3 data-i18n="trio.news.t">Notícias</h3><p data-i18n="trio.news.p">As últimas notícias, novidades e reviews do mundo dos videojogos, tecnologia e entretenimento.</p></figcaption>
+          <img src="img/news.jpg" width="1920" height="774" loading="lazy" alt="The News page" data-i18n-alt="alt.news">
+          <figcaption><h3 data-i18n="trio.news.t">News</h3><p data-i18n="trio.news.p">The latest news, updates and reviews from the world of video games, technology and entertainment.</p></figcaption>
         </figure>
         <figure class="trio-item">
-          <img src="img/releases.jpg" width="1920" height="774" loading="lazy" alt="O calendário dos Lançamentos" data-i18n-alt="alt.releases">
-          <figcaption><h3 data-i18n="trio.releases.t">Lançamentos</h3><p data-i18n="trio.releases.p">O calendário com os próximos lançamentos, com a tua wishlist e os jogos grátis por tempo limitado em destaque.</p></figcaption>
+          <img src="img/releases.jpg" width="1920" height="774" loading="lazy" alt="The Releases calendar" data-i18n-alt="alt.releases">
+          <figcaption><h3 data-i18n="trio.releases.t">Releases</h3><p data-i18n="trio.releases.p">A calendar of upcoming releases, with your wishlist and limited-time free games highlighted.</p></figcaption>
         </figure>
         <figure class="trio-item">
-          <img src="img/shop.jpg" width="1920" height="774" loading="lazy" alt="A Loja, com os preços de várias lojas lado a lado" data-i18n-alt="alt.shop">
-          <figcaption><h3 data-i18n="trio.shop.t">Loja</h3><p data-i18n="trio.shop.p">Procura e compara os preços dos jogos.</p></figcaption>
+          <img src="img/shop.jpg" width="1920" height="774" loading="lazy" alt="The Store, with prices from several stores side by side" data-i18n-alt="alt.shop">
+          <figcaption><h3 data-i18n="trio.shop.t">Store</h3><p data-i18n="trio.shop.p">Search and compare game prices.</p></figcaption>
         </figure>
       </div>
     </div>
@@ -130,23 +139,23 @@
   <section class="band band-tv">
     <div class="wrap split split-rev">
       <div class="split-text">
-        <h2 data-i18n="tv.title">Modo TV</h2>
-        <p data-i18n="tv.p">Para afastar o teclado e rato, pegar no comando e relaxar. Ecrã inteiro com navegação focada para uso de comando no sofá.</p>
+        <h2 data-i18n="tv.title">TV mode</h2>
+        <p data-i18n="tv.p">Put the keyboard and mouse away, pick up the controller and relax. Full screen, with navigation built for using a controller on the sofa.</p>
       </div>
       <figure class="shot shot-bleed-left">
-        <img src="img/tv.jpg" width="1920" height="810" loading="lazy" alt="O modo TV, com botões do comando no rodapé" data-i18n-alt="alt.tv">
+        <img src="img/tv.jpg" width="1920" height="810" loading="lazy" alt="TV mode, with controller buttons along the bottom" data-i18n-alt="alt.tv">
       </figure>
     </div>
   </section>
 
   <section class="band">
     <div class="wrap">
-      <h2 class="narrow" data-i18n="more.title">Mais funcionalidades do Arcada</h2>
+      <h2 class="narrow" data-i18n="more.title">More Arcada features</h2>
       <ul class="feats">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><h3 data-i18n="more.time.t">Conta o tempo</h3><p data-i18n="more.time.p">Em cada sessão e em cada jogo, o tempo de jogo é contabilizado e incorporado nas estatísticas.</p></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-3.6L6 20V5.5a1 1 0 0 1 1-1z"/></svg><h3 data-i18n="more.order.t">Organiza à tua medida</h3><p data-i18n="more.order.p">Favoritos, coleções, progresso do jogo, notas e jogos ocultos, com filtros e pesquisa.</p></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="9" width="17" height="11" rx="1.5"/><path d="M12 9v11M3.5 13h17M12 9c-1.5-3.5-5.5-4-5.5-1.5S10 9 12 9zm0 0c1.5-3.5 5.5-4 5.5-1.5S14 9 12 9z"/></svg><h3 data-i18n="more.free.t">Jogos free-to-play e demos</h3><p data-i18n="more.free.p">Procura demos e jogos free-to-play que ainda não tens na biblioteca e adiciona-os diretamente pelo Arcada.</p></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5s1.2-6.1 3.5-8.5z"/></svg><h3 data-i18n="more.lang.t">Sete idiomas</h3><p data-i18n="more.lang.p">Português, Inglês, Espanhol, Francês, Alemão, Chinês simplificado e Japonês.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><h3 data-i18n="more.time.t">Counts your time</h3><p data-i18n="more.time.p">In every session and every game, your play time is counted and added to the statistics.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-3.6L6 20V5.5a1 1 0 0 1 1-1z"/></svg><h3 data-i18n="more.order.t">Organise it your way</h3><p data-i18n="more.order.p">Favourites, collections, game progress, notes and hidden games, with filters and search.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="9" width="17" height="11" rx="1.5"/><path d="M12 9v11M3.5 13h17M12 9c-1.5-3.5-5.5-4-5.5-1.5S10 9 12 9zm0 0c1.5-3.5 5.5-4 5.5-1.5S14 9 12 9z"/></svg><h3 data-i18n="more.free.t">Free-to-play games and demos</h3><p data-i18n="more.free.p">Find demos and free-to-play games you don’t have in your library yet and add them straight from Arcada.</p></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5s1.2-6.1 3.5-8.5z"/></svg><h3 data-i18n="more.lang.t">Seven languages</h3><p data-i18n="more.lang.p">Portuguese, English, Spanish, French, German, Simplified Chinese and Japanese.</p></li>
       </ul>
     </div>
   </section>
@@ -154,13 +163,13 @@
   <section class="band band-deep" id="privacidade">
     <div class="wrap split">
       <div class="split-text">
-        <h2 data-i18n="privacy.title">Seguro e privado</h2>
-        <p data-i18n="privacy.p1">O Arcada não recolhe informações sobre ti.</p>
-        <p data-i18n="privacy.p2">A biblioteca, as sessões, as definições e as imagens ficam guardadas localmente no teu computador.</p>
-        <p data-i18n="privacy.p3">São usadas cópias de segurança para levar os dados do teu Arcada para outro computador: são ficheiros teus, nada é partilhado online.</p>
+        <h2 data-i18n="privacy.title">Safe and private</h2>
+        <p data-i18n="privacy.p1">Arcada doesn’t collect information about you.</p>
+        <p data-i18n="privacy.p2">Your library, sessions, settings and images are stored locally on your computer.</p>
+        <p data-i18n="privacy.p3">Backups are used to take your Arcada data to another computer: they’re your own files, and nothing is shared online.</p>
       </div>
       <figure class="shot">
-        <img src="img/stats.jpg" width="1920" height="774" loading="lazy" alt="As Estatísticas, com as horas por semana e os dias de jogo do último ano" data-i18n-alt="alt.stats">
+        <img src="img/stats.jpg" width="1920" height="774" loading="lazy" alt="Statistics, with hours per week and play days over the last year" data-i18n-alt="alt.stats">
       </figure>
     </div>
   </section>
@@ -168,23 +177,23 @@
   <section class="band download" id="descarregar">
     <div class="wrap download-in">
       <svg class="door" viewBox="0 0 120 150" aria-hidden="true"><path d="M14 146V62a46 46 0 0 1 92 0v84" fill="none" stroke="url(#dg)" stroke-width="10" stroke-linecap="round"/><path d="M50 74v44l36-22z" fill="#FF7A5C"/><defs><linearGradient id="dg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A7E"/><stop offset="1" stop-color="#FF6A48"/></linearGradient></defs></svg>
-      <h2 data-i18n="dl.title">Descarrega o Arcada</h2>
-      <a class="btn btn-big" href="#" data-download data-i18n="cta.download">Descarregar para Windows</a>
-      <p class="meta" data-version data-i18n="cta.meta">Windows 10 e 11, 64 bits</p>
+      <h2 data-i18n="dl.title">Download Arcada</h2>
+      <a class="btn btn-big" href="#" data-download data-i18n="cta.download">Download for Windows</a>
+      <p class="meta" data-version data-i18n="cta.meta">Windows 10 and 11, 64-bit</p>
       <ul class="notes">
-        <li data-i18n="dl.alpha">O Arcada ainda está em versão alfa: está em testes e vai mudando depressa.</li>
-        <li data-i18n="dl.smartscreen">O instalador ainda não tem assinatura digital, por isso o Windows pode mostrar «O Windows protegeu o seu PC». Carrega em Mais informações e depois em Executar mesmo assim.</li>
-        <li data-i18n="dl.updates">Depois de instalado, atualiza-se sozinho.</li>
+        <li data-i18n="dl.alpha">Arcada is still an alpha: it’s being tested and changes quickly.</li>
+        <li data-i18n="dl.smartscreen">The installer isn’t digitally signed yet, so Windows may show “Windows protected your PC”. Click More info and then Run anyway.</li>
+        <li data-i18n="dl.updates">Once installed, it updates itself.</li>
       </ul>
-      <a class="all" href="#" data-releases data-i18n="dl.all">Todas as versões no GitHub</a>
+      <a class="all" href="#" data-releases data-i18n="dl.all">All versions on GitHub</a>
     </div>
   </section>
 </main>
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <p data-i18n="foot.trademarks">O Arcada não tem ligação a nenhuma das lojas. Steam, Epic Games, GOG, Xbox, Ubisoft Connect, EA app, Battle.net, Riot e Rockstar são marcas dos respetivos donos.</p>
-    <p data-i18n="foot.art">As capas e as imagens dos jogos pertencem aos respetivos donos.</p>
+    <p data-i18n="foot.trademarks">Arcada isn’t affiliated with any of the stores. Steam, Epic Games, GOG, Xbox, Ubisoft Connect, EA app, Battle.net, Riot and Rockstar are trademarks of their respective owners.</p>
+    <p data-i18n="foot.art">Game covers and images belong to their respective owners.</p>
   </div>
 </footer>
 </body>
