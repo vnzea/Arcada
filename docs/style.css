@@ -172,3 +172,15 @@ code { font: 500 0.92em/1 var(--text); color: var(--cal); background: rgba(238, 
   .trio-item.wide { grid-template-columns: minmax(0, 1fr); }
   .trio-item.wide h3 { margin-top: 20px; }
 }
+
+/* (28/12) a página de privacidade (privacy.html): uma coluna de texto para ler */
+.policy { padding: 56px 0 72px; }
+.policy-in { max-width: 74ch; }
+.policy h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); margin-bottom: 0.5em; }
+.policy-lead { font-size: 1.1rem; color: var(--mist); margin-bottom: 1.6em; }
+.policy-part { margin-top: 2.2em; }
+.policy-part h2 { font-size: 1.6rem; line-height: 1.1; margin-bottom: 0.6em; }
+.policy-part p, .policy-part li { margin-bottom: 0.8em; }
+.policy-part ul { padding-left: 1.2em; max-width: 66ch; color: var(--mist); }
+.policy-part li::marker { color: var(--coral); }
+.policy-date { margin-top: 2.4em; font-size: 0.85rem; color: var(--mist); }
